@@ -1,0 +1,33 @@
+{
+  "name": "IDOP",
+  "symbol": "IDOP",
+  "description": "Intelligent Digital Observation Protocol (IDOP) is a Solana-based project designed to connect local-first financial market observation, probabilistic analysis, rule-based trading automation, and an opt-in service network. The IDOP token is intended for subscription payments, service benefits, and stake-weighted governance. Features are subject to development, security review, and applicable regulatory requirements.",
+  "image": "https://idoprotocol.github.io/metadata/idop.png",
+  "external_url": "https://idoprotocol.github.io/idop-docs/",
+  "attributes": [
+    {
+      "trait_type": "Blockchain",
+      "value": "Solana"
+    },
+    {
+      "trait_type": "Token Standard",
+      "value": "Token-2022"
+    },
+    {
+      "trait_type": "Maximum Supply (Planned)",
+      "value": "17000000000"
+    },
+    {
+      "trait_type": "Initial Circulation (Planned)",
+      "value": "17000000"
+    },
+    {
+      "trait_type": "Daily Unlock (Planned)",
+      "value": "46575"
+    },
+    {
+      "trait_type": "Decimals (Planned)",
+      "value": "6"
+    }
+  ]
+}
